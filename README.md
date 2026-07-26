@@ -337,8 +337,3 @@ Screenshot berikut merupakan bagian lanjutan dari halaman input transaksi sampah
 <p align="center">
   <img src="screenshot/WEB%20(Admin)/Input%20Transaksi%20Sampah%20(2).png" width="800">
 </p>
-
-    ├── Transaksi Penukaran Poin.png
-    ├── Detail Transaksi Penukaran Sampah.png
-    ├── Input Transaksi Sampah.png
-    └── Input Transaksi Sampah (2).png

@@ -1,4 +1,4 @@
-# trash_to_cash
+# Trash2Cash
 Projek tugas akhir kuliah studi informatika saya
 
 # Aplikasi Pengelolaan Sampah dan Penukaran Poin
@@ -63,7 +63,7 @@ Beberapa fitur yang tersedia pada sistem web untuk admin:
 Halaman login digunakan oleh nasabah untuk masuk ke dalam aplikasi menggunakan akun yang telah terdaftar.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Login.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Login.jpg" width="300">
 </p>
 
 ---
@@ -73,7 +73,7 @@ Halaman login digunakan oleh nasabah untuk masuk ke dalam aplikasi menggunakan a
 Halaman register digunakan oleh pengguna baru untuk membuat akun pada aplikasi.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Register.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Register.jpg" width="300">
 </p>
 
 ---
@@ -83,7 +83,7 @@ Halaman register digunakan oleh pengguna baru untuk membuat akun pada aplikasi.
 Halaman home merupakan halaman utama yang menampilkan informasi dan fitur utama aplikasi yang dapat digunakan oleh nasabah.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Home.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Home.jpg" width="300">
 </p>
 
 ---
@@ -93,7 +93,7 @@ Halaman home merupakan halaman utama yang menampilkan informasi dan fitur utama 
 Halaman tukar poin digunakan oleh nasabah untuk melakukan penukaran poin yang telah dikumpulkan.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Tukar%20Poin.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Tukar%20Poin.jpg" width="300">
 </p>
 
 ---
@@ -103,7 +103,7 @@ Halaman tukar poin digunakan oleh nasabah untuk melakukan penukaran poin yang te
 Halaman tukar sampah digunakan oleh nasabah untuk melakukan proses penukaran sampah.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Tukar%20Sampah.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Tukar%20Sampah.jpg" width="300">
 </p>
 
 ---
@@ -113,7 +113,7 @@ Halaman tukar sampah digunakan oleh nasabah untuk melakukan proses penukaran sam
 Halaman input sampah digunakan untuk memasukkan data sampah yang akan diproses dalam sistem.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Input%20Sampah.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Input%20Sampah.jpg" width="300">
 </p>
 
 ---
@@ -123,7 +123,7 @@ Halaman input sampah digunakan untuk memasukkan data sampah yang akan diproses d
 Halaman ini menampilkan keterangan atau informasi terkait proses input sampah yang dilakukan oleh nasabah.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Keterangan%20Input%20Sampah.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Keterangan%20Input%20Sampah.jpg" width="300">
 </p>
 
 ---
@@ -133,7 +133,7 @@ Halaman ini menampilkan keterangan atau informasi terkait proses input sampah ya
 Halaman ini menampilkan informasi terkait kode verifikasi yang digunakan dalam proses transaksi atau validasi data.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Keterangan%20Kode%20Verifikasi.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Keterangan%20Kode%20Verifikasi.jpg" width="300">
 </p>
 
 ---
@@ -143,7 +143,7 @@ Halaman ini menampilkan informasi terkait kode verifikasi yang digunakan dalam p
 Halaman riwayat sampah digunakan untuk melihat daftar atau riwayat transaksi sampah yang telah dilakukan oleh nasabah.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Riwayat%20Sampah.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Riwayat%20Sampah.jpg" width="300">
 </p>
 
 ---
@@ -153,7 +153,7 @@ Halaman riwayat sampah digunakan untuk melihat daftar atau riwayat transaksi sam
 Halaman riwayat poin digunakan untuk melihat riwayat perolehan dan penggunaan poin oleh nasabah.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Riwayat%20Poin.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Riwayat%20Poin.jpg" width="300">
 </p>
 
 ---
@@ -163,7 +163,7 @@ Halaman riwayat poin digunakan untuk melihat riwayat perolehan dan penggunaan po
 Halaman leaderboard menampilkan peringkat pengguna berdasarkan jumlah poin atau aktivitas yang diperoleh dalam sistem.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Leaderboard.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Leaderboard.jpg" width="300">
 </p>
 
 ---
@@ -173,7 +173,7 @@ Halaman leaderboard menampilkan peringkat pengguna berdasarkan jumlah poin atau 
 Halaman ini menampilkan statistik dari season yang telah berlangsung.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Season%20History%20-%20Statistik.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Season%20History%20-%20Statistik.jpg" width="300">
 </p>
 
 ---
@@ -183,7 +183,7 @@ Halaman ini menampilkan statistik dari season yang telah berlangsung.
 Halaman ini menampilkan leaderboard pribadi pengguna pada season tertentu.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Season%20History%20-%20Leaderboard%20bagian%20Pribadi.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Season%20History%20-%20Leaderboard%20bagian%20Pribadi.jpg" width="300">
 </p>
 
 ---
@@ -193,7 +193,7 @@ Halaman ini menampilkan leaderboard pribadi pengguna pada season tertentu.
 Halaman ini menampilkan leaderboard seluruh pengguna pada season tertentu.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Season%20History%20-%20Leaderboard%20bagian%20Semua.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Season%20History%20-%20Leaderboard%20bagian%20Semua.jpg" width="300">
 </p>
 
 ---
@@ -203,7 +203,7 @@ Halaman ini menampilkan leaderboard seluruh pengguna pada season tertentu.
 Halaman profil digunakan oleh nasabah untuk melihat informasi akun dan data profil pengguna.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Profil.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Profil.jpg" width="300">
 </p>
 
 ---
@@ -213,7 +213,7 @@ Halaman profil digunakan oleh nasabah untuk melihat informasi akun dan data prof
 Halaman edit profil digunakan oleh nasabah untuk mengubah atau memperbarui informasi profil pengguna.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Edit%20Profil.png" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Edit%20Profil.jpg" width="300">
 </p>
 
 ---

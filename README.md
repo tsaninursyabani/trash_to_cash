@@ -338,54 +338,6 @@ Screenshot berikut merupakan bagian lanjutan dari halaman input transaksi sampah
   <img src="screenshot/WEB%20(Admin)/Input%20Transaksi%20Sampah%20(2).png" width="800">
 </p>
 
----
-
-# Teknologi yang Digunakan
-
-Teknologi yang digunakan dalam pengembangan aplikasi ini antara lain:
-
-- Flutter
-- Dart
-- [Teknologi Web Admin]
-- [Framework Backend]
-- [Database]
-- [Teknologi Lainnya]
-
----
-
-# Struktur Repository
-
-Berikut merupakan struktur folder screenshot yang digunakan dalam dokumentasi project:
-
-```text
-screenshot/
-├── MOBILE APP (Nasabah)/
-│   ├── Login.png
-│   ├── Register.png
-│   ├── Home.png
-│   ├── Tukar Poin.png
-│   ├── Tukar Sampah.png
-│   ├── Input Sampah.png
-│   ├── Keterangan Input Sampah.png
-│   ├── Keterangan Kode Verifikasi.png
-│   ├── Riwayat Sampah.png
-│   ├── Riwayat Poin.png
-│   ├── Leaderboard.png
-│   ├── Season History - Statistik.png
-│   ├── Season History - Leaderboard bagian Pribadi.png
-│   ├── Season History - Leaderboard bagian Semua.png
-│   ├── Profil.png
-│   └── Edit Profil.png
-│
-└── WEB (Admin)/
-    ├── Login Admin.png
-    ├── Register Admin.png
-    ├── Dashboard Admin.png
-    ├── Data Jenis Sampah.png
-    ├── Data User.png
-    ├── Leaderboard.png
-    ├── Winner Season.png
-    ├── Transaksi Penukaran Sampah.png
     ├── Transaksi Penukaran Poin.png
     ├── Detail Transaksi Penukaran Sampah.png
     ├── Input Transaksi Sampah.png

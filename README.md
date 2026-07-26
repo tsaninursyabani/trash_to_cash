@@ -108,12 +108,12 @@ Halaman tukar sampah digunakan oleh nasabah untuk melakukan proses penukaran sam
 
 ---
 
-### 1.6 Input Sampah
+### 1.6 Input Transaksi Sampah
 
 Halaman input sampah digunakan untuk memasukkan data sampah yang akan diproses dalam sistem.
 
 <p align="center">
-  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Input%Transaksi%20Sampah.jpg" width="300">
+  <img src="screenshot/MOBILE%20APP%20(Nasabah)/Input%20Transaksi%20Sampah.jpg" width="300">
 </p>
 
 ---
